@@ -33,9 +33,7 @@ export default defineConfig({
     ]),
     server: {
         watch: {
-            ignored: [
-                '**/vendor/**',
-            ],
+            ignored: ['**/vendor/**'],
         },
     },
     lint: {
