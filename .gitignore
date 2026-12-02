@@ -1,0 +1,55 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# 依存・ビルド生成物
+node_modules/
+dist/
+build/
+.next/
+*.log
+
+# 機密（コミット禁止）
+.env
+.env.*
+*.pem
+*.p12
+*.key
+*credentials*
+*secrets*
+
+# Laravel
+/vendor/
+/public/build/
+/public/hot
+/storage/*.key
+.phpunit.result.cache
+.phpunit.cache/
+# 環境変数の例はコミットする
+!.env.example
+
+# Laravel スターターキット（Vue）の既定から追記
+/bootstrap/ssr
+/public/fonts-manifest.dev.json
+/public/storage
+/storage/pail
+/resources/js/actions
+/resources/js/routes
+/resources/js/wayfinder
+.env.backup
+.env.production
+.phpactor.json
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/auth.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# ブラウザテスト（Pest）の失敗時のスクリーンショット・トレース
+/tests/Browser/Screenshots
+/tests/Browser/Traces
